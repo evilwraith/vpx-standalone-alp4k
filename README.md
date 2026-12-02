@@ -74,10 +74,11 @@ Please ensure your files are named:
 | nvram.nv | :x: | NVRAM file needed for the table to initialize (should not have high-scores from play) |
 | pinmame.ini | :x: | PinMAME per-ROM settings (DMD tint, sound, cheat). Installed to the table's `pinmame/ini` folder renamed to `<romVersion>.ini`, so the table must also have a ROM |
 | playfield.png | :x: | Playfield image to use during loading |
+| table.b2sdisplays | :x: | VPX 10.9 only. Where the DMD is drawn on the backglass artwork (the `<Displays>` records of the B2S plugin, kept beside the backglass). Installed to the table folder renamed to `<table folder>.b2sdisplays`, next to the `.directb2s`. VPX 10.8.0 does not read it |
 | table.dif | :x: | VPUPatch diff. Applied to the downloaded `.vpx` with `vpxtool patch` before install, for tables whose author publishes a patch rather than a whole table |
 | table.ini | :x: | VPX settings to overried to use the table |
 | table.vbs | :x: | VBS file to use instead of the one built-in to the VPX |
-| use_these_pup_files.zip | :x: | Replacement PUP pack files. Extracted over the installed pack's folder under `pupvideos`, so it only applies to tables whose `table.yml` sets `pupRequired` or `pupBundled` |
+| use_these_pup_files.zip | :x: | Replacement PUP pack files. Extracted over the installed pack's folder under `pupvideos`, so it only applies to tables whose `table.yml` sets `pupRequired` or `pupBundled`. A `displays.pup` in it tells VPX 10.9 where the DMD is drawn on the pack's screen; VPX 10.8.0 does not read that file |
 | VPReg.ini | :x: | Registry emulation file. If high scores are in the file, ensure the following initials are used JSM, CTH, NIX, VPX |
 
 ### Validate table.yml before committing
