@@ -1,5 +1,6 @@
 ---
 backglassChecksum: "3BB0FBA943861D6D5DCA4224E53EF2EE"
+backglassNotes: "Download 'X-Men Wolverine LE (Stern 2012) full dmd.zip'"
 backglassVPSId: "6p2tjIwLte"
 coloredROMChecksum:
   - "9C190BE91D8FBA222E7CB4A624799FF2"
@@ -9,13 +10,13 @@ coloredROMPin2DMD: true
 coloredROMVPSId: "UySa9Zil"
 fps: 60
 romChecksum: "EA3097A82B483FDD726545595751AE90"
-romNotes: "Download 'X-Men LE 1.51 Game Code'"
-romVPSId: "CI1rzZngJ-"
-tableVPSId: "JjZGAssNXT"
-tagline: "'I'm the best there is at what I do, and what I do ain't nice.'"
+romVPSId: "ZyQybMpZ"
+tableNameOverride: "X-Men Wolverine LE"
+tableVPSId: "FTxECos3"
+tagline: "Go try that again Bub!"
 testers:
-  - "Wraith"
   - "Bla1ze"
+  - "Wraith"
   - "Boris"
-vpxChecksum: "CA5C7B56B6B1A411D0F88197B37C1C73"
-vpxVPSId: "dARgmfwqEe"
+vpxChecksum: "9CE06DD0D91940C89BD39AF39090C6C9"
+vpxVPSId: "3AML_w5N4S"
