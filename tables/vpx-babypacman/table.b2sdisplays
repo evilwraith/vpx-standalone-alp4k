@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DirectB2SData>
+    <Displays>
+        <DMD Target="Backglass" X="286" Y="82" W="644" H="859" GlassRoughness="0.1"/>
+        <DMD Target="Backglass" X="0" Y="0" W="0" H="0" GlassRoughness="0.1"/>
+        <DMD Target="ScoreView" X="2" Y="2" W="654" H="872"/>
+    </Displays>
+</DirectB2SData>
