@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <DirectB2SData>
     <Displays>
-        <DMD Target="ScoreView" X="-269" Y="617" W="2451" H="416"/>
+        <DMD Target="ScoreView" X="80" Y="617" W="1751" H="416"/>
     </Displays>
 </DirectB2SData>
